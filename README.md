@@ -60,6 +60,20 @@ The projects below are self-directed — mostly built on synthetic data by desig
 
 ## ⭐ Start Here: Flagship Project
 
+
+**[Data-Modeling-Demonstrations](https://github.com/ikidevz/Data-Modeling-Demonstrations)**
+
+![Cover_Image](https://raw.githubusercontent.com/ikidevz/Data-Modeling-Demonstrations/main/assets/cover.png)
+
+Five independent, runnable projects showing how different data modeling styles are built on the same Medallion architecture, starting from living OLTP systems and orchestrated by Airflow.
+
+- **Five Independent Modeling Blueprints**: Not a centralized dbt project or live multi-project Data Mesh, but five focused, production-shaped implementations covering Relational 3NF, Star Schema, One Big Table, Snowflake Schema, and Data Vault.
+
+- **Consistent Architecture and Standards**: Each blueprint starts with real operational data and follows identical layering, naming conventions, testing practices, and access rules to demonstrate how different modeling approaches are built.
+
+- **Fully Local Infrastructure**: Everything runs through Docker, including two PostgreSQL servers (OLTP and OLAP), Airflow, pgAdmin, a synthetic-data generator, an incremental OLTP-to-Bronze extractor, and five independent dbt projects orchestrated by five Airflow DAGs.
+
+
 **[Enterprise Holdings Multi-Subsidiary Data Platform](https://github.com/ikidevz/Enterprise-Holdings-Multi-Subsidiary-Data-Platform)**
 
 ![Cover_Image](https://raw.githubusercontent.com/ikidevz/Enterprise-Holdings-Multi-Subsidiary-Data-Platform/main/assets/image.png)
