@@ -74,6 +74,32 @@ Five independent, runnable projects showing how different data modeling styles a
 - **Fully Local Infrastructure**: Everything runs through Docker, including two PostgreSQL servers (OLTP and OLAP), Airflow, pgAdmin, a synthetic-data generator, an incremental OLTP-to-Bronze extractor, and five independent dbt projects orchestrated by five Airflow DAGs.
 
 
+**[My-Own-FastAPI-Backend-Boilerplate](https://github.com/ikidevz/My-Own-FastAPI-Backend-Boilerplate)**
+
+![Cover_Image](https://github.com/ikidevz/My-Own-FastAPI-Backend-Boilerplate/raw/main/assets/cover.png)
+
+A reusable FastAPI backend boilerplate for REST APIs, built on the UNIX philosophy of small modules with one job, so a new project doesn't have to start accounts, access control and operations from scratch.
+
+- Request → router → service → repository → database, with feature-based modules and architecture rules enforced by tests
+  
+- Designed for safe retries and reliable delivery, with idempotency keys for creating webhooks, API keys and files, a transactional outbox, at-least-once event processing and signed webhooks with dead-letter handling
+
+- Covers the breadth of a backend: JWT auth with rotating refresh tokens, optional multi-tenancy, role-based permissions, scoped API keys, file uploads, audit trails, Prometheus metrics, and tested support for SQLite, PostgreSQL and MySQL
+
+
+**[NextJS-Boilerplate](https://github.com/ikidevz/NextJS-Boilerplate)**
+
+![Cover_Image](https://github.com/ikidevz/NextJS-Boilerplate/raw/main/public/cover.png)
+
+A frontend-first Next.js starter for web projects, built so you can start by assembling screens instead of rebuilding the basics.
+
+ - Route → feature → layout → composites → UI primitives, with a clear import direction and self-contained feature slices
+   
+ - Designed to be adapted and trimmed, with mock data you can swap for a real API or database, shareable URL-based search and pagination, and an optional dashboard layout and gallery of about 70 layouts
+
+- Covers the breadth of a modern frontend: Next.js App Router, TypeScript, Tailwind CSS v4, light and dark themes, React Hook Form with Zod validation, Server-Sent Events demos, and loading, empty and error states
+
+
 **[Enterprise Holdings Multi-Subsidiary Data Platform](https://github.com/ikidevz/Enterprise-Holdings-Multi-Subsidiary-Data-Platform)**
 
 ![Cover_Image](https://raw.githubusercontent.com/ikidevz/Enterprise-Holdings-Multi-Subsidiary-Data-Platform/main/assets/image.png)
