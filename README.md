@@ -74,19 +74,148 @@ Five runnable projects comparing **3NF, Star, Snowflake, One Big Table and Data 
 
 ## 🚀 Open-source tools on PyPI
 
-| Tool | What it does | Install |
-|---|---|---|
-| [Iki-ETL-Table-Driven](https://github.com/ikidevz/Iki-ETL-Table-Driven) | Config-driven extract → transform → validate → load, via CLI or Python | `pip install ikietl` |
-| [ikiapikit](https://github.com/ikidevz/ikiapikit) | REST and GraphQL client with pagination, retries, DataFrames and Parquet export | `pip install ikiapikit` |
-| [Iki_DQ_Check](https://github.com/ikidevz/Iki_DQ_Check) | 25+ data quality checks for Pandas, Polars, DuckDB and SQL | `pip install iki-dq-check` |
-| [IkiDataGenerator](https://github.com/ikidevz/IkiDataGenerator) | Synthetic data with 700+ fields across 22 categories | `pip install iki-data-generator` |
-| [Iki_PII_Masker](https://github.com/ikidevz/Iki_PII_Masker) | PII auto-detection and masking with 10+ strategies and dry runs | `pip install iki-pii-masker` |
-| [IkiProtect](https://github.com/ikidevz/IkiProtect) | Detect, mask, hash, encrypt and tokenize text or files | `pip install ikiprotect` |
-| [IkiSchema](https://github.com/ikidevz/IkiSchema) | Infer, compare and validate data schemas | `pip install ikischema` |
-| [Iki Data Governance](https://github.com/ikidevz/ikidgov-Iki-Data-Goverance) | Scan sources, classify columns, evaluate role-based access policies | `pip install ikidgov` |
-| [IkiChunk](https://github.com/ikidevz/IkiChunk) | Split large files and process them in parallel, with no required dependencies | `pip install ikichunk` |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Also: [Iki_Scraper](https://github.com/ikidevz/Iki_Scraper), an async Playwright scraping framework with change detection and resumable runs.
+**[IkiDataGenerator](https://github.com/ikidevz/IkiDataGenerator)**
+
+<img src="https://raw.githubusercontent.com/ikidevz/IkiDataGenerator/refs/heads/main/assets/cover.png" width="100%" alt="IkiDataGenerator cover"/>
+
+Synthetic data with <b>729 fields</b> across 22 categories. Reproducible seeds and 14 export formats, including CSV, JSON, SQL, Excel, Parquet and DuckDB.
+
+```bash
+pip install iki-data-generator
+```
+
+</td>
+<td width="50%" valign="top">
+
+**[ikiapikit](https://github.com/ikidevz/ikiapikit)**
+
+<img src="https://raw.githubusercontent.com/ikidevz/ikiapikit/main/assets/cover.png" width="100%" alt="ikiapikit cover"/>
+
+One client for REST and GraphQL APIs: auth, pagination, retries, rate limits, async streaming, DataFrames and file exports.
+
+```bash
+pip install ikiapikit
+```
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[IkiProtect](https://github.com/ikidevz/IkiProtect)**
+
+<img src="https://raw.githubusercontent.com/ikidevz/IkiProtect/main/assets/image.png" width="100%" alt="IkiProtect cover"/>
+
+Finds PII and leaked secrets, then masks, hashes, encrypts, tokenizes or signs. Includes JWT support and key splitting, via CLI or Python.
+
+```bash
+pip install ikiprotect
+```
+
+</td>
+<td width="50%" valign="top">
+
+**[Iki_PII_Masker](https://github.com/ikidevz/Iki_PII_Masker)**
+
+<img src="https://raw.githubusercontent.com/ikidevz/Iki_PII_Masker/main/assets/image.png" width="100%" alt="Iki_PII_Masker cover"/>
+
+19 masking strategies and 18 file formats. Detects PII by column name or cell value, with reversible encryption, dry runs and output verification.
+
+```bash
+pip install iki-pii-masker
+```
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[IkiSchema](https://github.com/ikidevz/IkiSchema)**
+
+<img src="https://raw.githubusercontent.com/ikidevz/IkiSchema/main/assets/image.png" width="100%" alt="IkiSchema cover"/>
+
+Infers schemas from DataFrames, databases and files, diffs them, and checks new data against a saved contract.
+
+```bash
+pip install ikischema
+```
+
+</td>
+<td width="50%" valign="top">
+
+**[IkiChunk](https://github.com/ikidevz/IkiChunk)**
+
+<img src="https://raw.githubusercontent.com/ikidevz/IkiChunk/main/assets/image.png" width="100%" alt="IkiChunk cover"/>
+
+Splits large files and processes the parts in parallel, with safe atomic writes and hash verification. No required dependencies.
+
+```bash
+pip install ikichunk
+```
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Iki Data Governance](https://github.com/ikidevz/ikidgov-Iki-Data-Goverance)**
+
+<img src="https://raw.githubusercontent.com/ikidevz/ikidgov-Iki-Data-Goverance/main/assets/image.png" width="100%" alt="Iki Data Governance cover"/>
+
+Scans data sources, classifies columns and checks role-based access policies, configured through YAML per environment.
+
+```bash
+pip install ikidgov
+```
+
+</td>
+<td width="50%" valign="top">
+
+**[Iki_Scraper](https://github.com/ikidevz/Iki_Scraper)**
+
+<img src="https://tdhghaslnufgtzjybhhf.supabase.co/storage/v1/object/public/content/Data%20Tools%20Scripts/Iki-Scraper/img_cover.png" width="100%" alt="Iki_Scraper cover"/>
+
+Async Playwright scraping with structured and table extraction, change detection, resumable runs and sitemap discovery. <i>Not on PyPI yet.</i>
+
+```bash
+git clone https://github.com/ikidevz/Iki_Scraper.git
+```
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Iki_DQ_Check](https://github.com/ikidevz/Iki_DQ_Check)**
+
+<img src="https://tdhghaslnufgtzjybhhf.supabase.co/storage/v1/object/public/content/Data%20Tools%20Scripts/Iki-DQ-Check/cover.png" width="100%" alt="Iki_DQ_Check cover"/>
+
+25+ data quality checks in Lite, Standard and Advanced tiers, from the CLI or Python, for Pandas, Polars, DuckDB and SQL.
+
+```bash
+pip install iki-dq-check
+```
+
+</td>
+<td width="50%" valign="top">
+
+**[Iki-ETL-Table-Driven](https://github.com/ikidevz/Iki-ETL-Table-Driven)**
+
+<img src="https://raw.githubusercontent.com/ikidevz/Iki-ETL-Table-Driven/main/assets/image.png" width="100%" alt="Iki-ETL-Table-Driven cover"/>
+
+Extract → transform → validate → load described as config, across files and databases, with pandas or Polars, via CLI or Python.
+
+```bash
+pip install ikietl
+```
+
+</td>
+</tr>
+</table>
 
 ## 🛠️ Tech stack
 
